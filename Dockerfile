@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/ruby:latest@sha256:27e7b8e2ddfbf9bef78aa8238d4246e94966acdbc8f416518bb539060edf65cb
+FROM ghcr.io/dockhippie/ruby:latest@sha256:ee5ae8540f24b93d3e8721a4d50ce19f0c2879bd5b52f3aef700e24014677026
 ENTRYPOINT [""]
 
 # renovate: datasource=rubygems depName=ghi
